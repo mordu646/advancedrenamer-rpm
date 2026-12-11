@@ -37,3 +37,10 @@ sudo dnf remove advancedrenamer
 
 ## 5. Rückmeldung
 Ergebnis, Fedora-Version und Fehlerausgaben (Terminal) an mordu646 schicken.
+
+## Deinstallation testen
+
+    ./uninstall.sh
+    rpm -q advancedrenamer    # erwartet: "Paket advancedrenamer ist nicht installiert"
+
+Prüfen: Der Eintrag ist aus dem App-Menü verschwunden, `advancedrenamer` im Terminal wird nicht mehr gefunden.
