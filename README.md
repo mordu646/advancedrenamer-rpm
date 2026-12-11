@@ -12,3 +12,9 @@ Enthält keine Programmdateien, die .deb muss man selbst herunterladen.
     ./install.sh /pfad/zu/advancedrenamer_4_30_amd64.deb
 
 Prüfanleitung für Tester: siehe `PRUEFEN.md`.
+
+## Deinstallation
+
+    ./uninstall.sh
+
+(oder nur das Paket: `sudo dnf remove advancedrenamer`)
