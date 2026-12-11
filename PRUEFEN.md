@@ -44,3 +44,15 @@ Ergebnis, Fedora-Version und Fehlerausgaben (Terminal) an mordu646 schicken.
     rpm -q advancedrenamer    # erwartet: "Paket advancedrenamer ist nicht installiert"
 
 Prüfen: Der Eintrag ist aus dem App-Menü verschwunden, `advancedrenamer` im Terminal wird nicht mehr gefunden.
+
+## Bekannte harmlose Meldung
+
+Beim Start aus dem Terminal erscheint mehrfach:
+
+    ****** GDK unhandled event type ARenMain:TARenMain
+
+Das ist eine Meldung des Programms selbst, kein Fehler des Pakets. Sie hat keinen Einfluss auf die Funktion.
+
+## Funktionstest (Kernfunktion)
+
+Getestet: 16 Dateien umbenannt, danach waren alle Dateien weiterhin intakt und nutzbar.
