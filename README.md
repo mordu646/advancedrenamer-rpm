@@ -34,3 +34,13 @@ Oder nur das Paket entfernen: `sudo dnf remove advancedrenamer`
 
 - Das Paket bekommt keine automatischen Updates. Bei einer neuen Version: neue .deb laden, `Version` in der Spec anpassen und neu bauen.
 - Nur x86_64.
+
+## Lizenz und rechtliche Hinweise
+
+- **Inoffizielles Projekt.** Kein Teil von Advanced Renamer und nicht vom Hersteller unterstützt.
+- Advanced Renamer ist Copyright (c) Kim Jensen / Hulubulu Software. Es gelten die Lizenzbedingungen: https://www.advancedrenamer.com/license
+- Dieses Repo enthält nur Build-Skripte. **Jeder baut das RPM selbst aus seiner eigenen, offiziellen .deb, nur für das eigene System.** Fertige RPM-Pakete werden hier nicht verteilt und sollen nicht weitergegeben werden.
+- Das RPM enthält alle Dateien der .deb unverändert, einschließlich der Lizenzdatei.
+- Kostenlos nur für gelegentliche private Nutzung. Bei häufiger Nutzung ist eine persönliche Lizenz nötig. Unternehmen, Behörden und gemeinnützige Organisationen brauchen eine kommerzielle Lizenz.
+- Datenschutz (z. B. Update-Check): https://www.advancedrenamer.com/privacy
+- Die Skripte in diesem Repo werden ohne Gewähr bereitgestellt.
