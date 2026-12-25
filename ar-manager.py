@@ -8,7 +8,7 @@ gi.require_version("Adw", "1")
 from gi.repository import Adw, Gio, GLib, Gtk
 
 HERE = os.path.dirname(os.path.realpath(__file__))
-VERSION = "1.0"
+VERSION = "1.0.1"
 APP_ID = "io.github.mordu646.ARManager"
 WIKI = "https://wiki.mordulab.bid"
 REPO = "https://github.com/mordu646/advancedrenamer-rpm"
@@ -132,7 +132,7 @@ class Window(Adw.ApplicationWindow):
         else:
             self.status.set_title("Advanced Renamer ist aktuell" if self.latest
                                   else "Advanced Renamer ist installiert")
-            self.status_icon.set_from_icon_name("emblem-ok-symbolic")
+            self.status_icon.set_from_icon_name("object-select-symbolic")
             self.row_update.set_subtitle("Prüft auf eine neue Version")
 
     @staticmethod

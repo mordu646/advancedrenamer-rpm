@@ -1,7 +1,7 @@
 %global app_id io.github.mordu646.ARManager
 
 Name:           ar-manager
-Version:        1.0
+Version:        1.0.1
 Release:        1%{?dist}
 Summary:        GTK4 application to install and update Advanced Renamer on Fedora
 License:        MIT
@@ -66,5 +66,8 @@ appstream-util validate-relax --nonet %{buildroot}%{_metainfodir}/%{app_id}.meta
 %license %{_datadir}/ar-manager/LICENSE
 
 %changelog
+* Fri Dec 25 2026 mordu <https://wiki.mordulab.bid> - 1.0.1-1
+- Fix missing status icon on Fedora 45.
+
 * Fri Dec 25 2026 mordu <https://wiki.mordulab.bid> - 1.0-1
 - Initial package.
