@@ -27,6 +27,14 @@
   <url type="bugtracker">https://github.com/mordu646/advancedrenamer-rpm/issues</url>
   <url type="help">https://wiki.mordulab.bid</url>
 
+  <screenshots>
+    <screenshot type="default">
+      <caption>Status and actions at a glance</caption>
+      <caption xml:lang="de">Status und Aktionen auf einen Blick</caption>
+      <image>https://raw.githubusercontent.com/mordu646/advancedrenamer-rpm/main/docs/screenshot.png</image>
+    </screenshot>
+  </screenshots>
+
   <content_rating type="oars-1.1"/>
 
   <releases>
