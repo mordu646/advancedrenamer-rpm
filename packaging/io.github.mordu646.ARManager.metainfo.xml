@@ -38,6 +38,12 @@
   <content_rating type="oars-1.1"/>
 
   <releases>
+    <release version="1.0.1" date="2026-12-25">
+      <description>
+        <p>Fixes the missing status icon on Fedora 45.</p>
+        <p xml:lang="de">Behebt das fehlende Status-Symbol unter Fedora 45.</p>
+      </description>
+    </release>
     <release version="1.0" date="2026-12-25"/>
   </releases>
 </component>
