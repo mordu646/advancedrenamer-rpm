@@ -1,10 +1,12 @@
+%{!?pkgver:%global pkgver 4.30.0}
+
 Name:           advancedrenamer
-Version:        4.30.0
+Version:        %{pkgver}
 Release:        1%{?dist}
 Summary:        Batch file renaming application
 License:        LicenseRef-Proprietary
 URL:            https://www.advancedrenamer.com/
-Source0:        advancedrenamer-4.30.0.tar.gz
+Source0:        advancedrenamer-%{pkgver}.tar.gz
 ExclusiveArch:  x86_64
 
 %global debug_package %{nil}
@@ -36,6 +38,10 @@ Advanced Renamer, aus dem offiziellen .deb neu verpackt (private Nutzung).
 %install
 mkdir -p %{buildroot}/usr
 cp -a usr/. %{buildroot}/usr/
+# Dateiliste erzeugen, damit neue Dateien in späteren Versionen den Bau nicht abbrechen
+find %{buildroot} \( -type f -o -type l \) \
+    ! -path '*/usr/lib/advancedrenamer/*' ! -path '*/usr/share/advancedrenamer/*' \
+    -printf '"/%%P"\n' > files.lst
 
 %posttrans
 update-desktop-database -q %{_datadir}/applications &>/dev/null || :
@@ -47,14 +53,13 @@ update-desktop-database -q %{_datadir}/applications &>/dev/null || :
 update-mime-database %{_datadir}/mime &>/dev/null || :
 gtk-update-icon-cache -q -t %{_datadir}/icons/hicolor &>/dev/null || :
 
-%files
-%{_bindir}/*
+%files -f files.lst
 %{_prefix}/lib/advancedrenamer
 %{_datadir}/advancedrenamer
-%{_datadir}/applications/advancedrenamer.desktop
-%{_datadir}/icons/hicolor/128x128/apps/advancedrenamer.png
-%{_datadir}/mime/packages/advancedrenamer.xml
 
 %changelog
+* Fri Dec 25 2026 mordu
+- Version comes from the .deb, file list is generated
+
 * Fri Dec 11 2026 mordu - 4.30.0-1
 - Repackaged from upstream .deb

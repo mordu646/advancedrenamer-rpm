@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.mordu646.ARManager</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+
+  <name>AR Manager</name>
+  <summary>Install and update Advanced Renamer on Fedora</summary>
+  <summary xml:lang="de">Advanced Renamer unter Fedora installieren und aktualisieren</summary>
+  <developer id="io.github.mordu646">
+    <name>mordu</name>
+  </developer>
+
+  <description>
+    <p>AR Manager installs, updates and removes Advanced Renamer on Fedora. It downloads the official Debian package directly from the vendor, builds an RPM on your computer and installs it with DNF.</p>
+    <p xml:lang="de">AR Manager installiert, aktualisiert und entfernt Advanced Renamer unter Fedora. Das offizielle Debian-Paket wird direkt vom Hersteller geladen, auf deinem Rechner in ein RPM umgebaut und mit DNF installiert.</p>
+    <p>This is an unofficial community project, not affiliated with or endorsed by the vendor. Advanced Renamer is proprietary software by Kim Jensen / Hulubulu Software and is not included in this package. It is free for occasional personal use only; other use requires a license.</p>
+    <p xml:lang="de">Dies ist ein inoffizielles Community-Projekt, nicht vom Hersteller. Advanced Renamer ist proprietäre Software von Kim Jensen / Hulubulu Software und nicht in diesem Paket enthalten. Kostenlos ist nur die gelegentliche private Nutzung, sonst ist eine Lizenz nötig.</p>
+  </description>
+
+  <launchable type="desktop-id">io.github.mordu646.ARManager.desktop</launchable>
+  <provides>
+    <binary>ar-manager</binary>
+  </provides>
+
+  <url type="homepage">https://github.com/mordu646/advancedrenamer-rpm</url>
+  <url type="bugtracker">https://github.com/mordu646/advancedrenamer-rpm/issues</url>
+  <url type="help">https://wiki.mordulab.bid</url>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>Status and actions at a glance</caption>
+      <caption xml:lang="de">Status und Aktionen auf einen Blick</caption>
+      <image>https://raw.githubusercontent.com/mordu646/advancedrenamer-rpm/main/docs/screenshot.png</image>
+    </screenshot>
+  </screenshots>
+
+  <content_rating type="oars-1.1"/>
+
+  <releases>
+    <release version="1.0" date="2026-12-25"/>
+  </releases>
+</component>

@@ -4,13 +4,19 @@
 set -euo pipefail
 DEB="$(realpath "${1:?Pfad zur .deb angeben}")"
 HERE="$(cd "$(dirname "$0")" && pwd)"
+
+# Version aus der .deb lesen, immer dreistellig (4.30 -> 4.30.0)
+VER="$(dpkg-deb -f "$DEB" Version | sed -E 's/^[0-9]+://; s/-[^-]*$//')"
+[[ "$VER" =~ ^[0-9]+(\.[0-9]+)+$ ]] || { echo "Fehler: unerwartete Version in der .deb: '$VER'"; exit 1; }
+[[ "$VER" =~ ^[0-9]+\.[0-9]+$ ]] && VER="$VER.0"
+echo "Version: $VER"
+
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
 mkdir -p "$WORK/payload"
 cd "$WORK"
-ar x "$DEB"
-tar xf data.tar.* -C payload
+dpkg-deb -x "$DEB" payload
 rpmdev-setuptree
-tar czf ~/rpmbuild/SOURCES/advancedrenamer-4.30.0.tar.gz payload
-rpmbuild -bb "$HERE/advancedrenamer.spec"
-ls ~/rpmbuild/RPMS/x86_64/advancedrenamer-*.rpm
+tar czf ~/rpmbuild/SOURCES/"advancedrenamer-$VER.tar.gz" payload
+rpmbuild -bb --define "pkgver $VER" "$HERE/advancedrenamer.spec"
+ls ~/rpmbuild/RPMS/x86_64/advancedrenamer-"$VER"-*.rpm

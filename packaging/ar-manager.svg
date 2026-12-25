@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- Blauer Hintergrund, abgerundet -->
+  <rect x="8" y="8" width="112" height="112" rx="26" fill="#1a4f8b"/>
+  <!-- Weißes Symbol: Textfeld mit Cursor, darüber ein Pfeil nach unten -->
+  <g fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M64 26v28M50 42l14 14 14-14"/>
+    <rect x="28" y="70" width="72" height="30" rx="6"/>
+    <path d="M42 85h22"/>
+    <path d="M80 78v14" stroke-width="6"/>
+  </g>
+</svg>
