@@ -19,7 +19,17 @@ Der **AR Manager** ist eine kleine GTK4-App zum Installieren, Aktualisieren und 
 3. Baut daraus auf deinem Rechner ein RPM und installiert es per `dnf`
 4. Räumt alte `.deb`- und `.rpm`-Dateien auf
 
-Direkt aus dem Repo starten, ohne Installation:
+### Installation über COPR (Fedora)
+
+    sudo dnf copr enable mordu/ar-manager
+    sudo dnf install ar-manager
+
+Danach im App-Menü „AR Manager“ starten. Das COPR-Paket enthält nur den Manager, Advanced Renamer wird direkt vom Hersteller geladen.
+Projekt: https://copr.fedorainfracloud.org/coprs/mordu/ar-manager/
+
+### Ohne Installation
+
+Direkt aus dem Repo starten:
 
     sudo dnf install python3-gobject gtk4 libadwaita
     ./ar-manager.sh
