@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=AR Manager
+Comment=Install, update and remove Advanced Renamer on Fedora
+Comment[de]=Advanced Renamer für Fedora installieren, aktualisieren und entfernen
+Exec=ar-manager
+Icon=io.github.mordu646.ARManager
+Terminal=false
+Categories=System;PackageManager;
+Keywords=advanced;renamer;rename;update;rpm;

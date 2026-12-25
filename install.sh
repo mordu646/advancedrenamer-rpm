@@ -17,7 +17,7 @@ fi
 echo ">> Verwende: $DEB"
 
 # 3. Build-Werkzeuge installieren
-sudo dnf install -y rpm-build rpmdevtools binutils
+sudo dnf install -y rpm-build rpmdevtools dpkg
 
 # 4. RPM bauen
 "$HERE/build-rpm.sh" "$DEB"
