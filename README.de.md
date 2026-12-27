@@ -8,7 +8,9 @@ Der **AR Manager** installiert, aktualisiert und entfernt **Advanced Renamer** u
 
 🇬🇧 [English version](README.md) · 📖 [Wiki](https://wiki.mordulab.bid) · 📦 [COPR](https://copr.fedorainfracloud.org/coprs/mordu/ar-manager/)
 
-[![Buy Me a Coffee](https://raw.githubusercontent.com/mordu646/mordu646/main/assets/buy-me-a-coffee.svg)](https://buymeacoffee.com/mordu)
+[![Geschrieben in: Python + Shell](https://raw.githubusercontent.com/mordu646/mordu646/main/assets/badges/python-shell-de.svg)](https://github.com/mordu646/advancedrenamer-rpm)
+[![Lizenz: MIT](https://raw.githubusercontent.com/mordu646/mordu646/main/assets/badges/mit-de.svg)](LICENSE)
+[![Buy Me a Coffee: mordu](https://raw.githubusercontent.com/mordu646/mordu646/main/assets/badges/buy-me-a-coffee.svg)](https://buymeacoffee.com/mordu)
 
 > **Inoffizielles Community-Projekt**, nicht vom Hersteller und nicht von ihm unterstützt. Advanced Renamer ist © Kim Jensen / Hulubulu Software.
 > Repo und COPR-Paket enthalten nur den Manager und die Build-Skripte, nicht Advanced Renamer selbst.
