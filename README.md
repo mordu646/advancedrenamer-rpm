@@ -8,6 +8,8 @@
 
 🇩🇪 [Deutsche Version](README.de.md) · 📖 [Wiki](https://wiki.mordulab.bid) · 📦 [COPR](https://copr.fedorainfracloud.org/coprs/mordu/ar-manager/)
 
+[![Buy Me a Coffee](https://raw.githubusercontent.com/mordu646/mordu646/main/assets/buy-me-a-coffee.svg)](https://buymeacoffee.com/mordu)
+
 > **Unofficial community project**, not affiliated with or supported by the vendor. Advanced Renamer is © Kim Jensen / Hulubulu Software.
 > This repo and the COPR package contain only the manager and build scripts, not Advanced Renamer itself.
 
